@@ -1,0 +1,8 @@
+rank,recommendation,target_locations_or_groups,dashboard_evidence
+1,"Signal retiming, dedicated turning phases and traffic marshals during the evening peak","ISBT Junction, Saharanpur Chowk, Prince Chowk, Rispana Bridge, Jogiwala Chowk",Evening peak = 31.5% of accidents; 11 of 24 junctions at CI >= 0.85 for >= 3 h/day; top-5 CHI junctions hold 3190 accidents
+2,"Night-time speed enforcement, street-lighting audit and reflective delineators","Mussoorie Diversion, Mohkampur Flyover, Ladpur (Raipur Road)",Night band fatality rate 15.3% vs 9.0% network; Mussoorie Diversion FR 14.3%; Mohkampur Flyover FR 11.7%; Ladpur (Raipur Road) FR 11.0%
+3,"Fog-season (Dec-Jan) speed advisories, variable message signs and fog-light enforcement","Jogiwala Chowk, Dilaram Chowk, Ladpur (Raipur Road), Sahastradhara Crossing",Fog FR 14.8% (1.64x network); Dec-Jan = 17.9% of accidents but 22.9% of fatal accidents
+4,Priority resurfacing and pothole repair of damaged road segments,"1085 accident-linked damaged-surface records, concentrated in South and West zones",Damaged-road FR 13.5% vs 7.9% dry; 146 fatal accidents
+5,Two-wheeler helmet and lane-discipline enforcement drives,"City-wide, prioritising hotspot junctions",Two-wheelers = 46.0% of accidents and 49.1% of fatal accidents
+6,Heavy-vehicle time restrictions and segregated bus bays,"ISBT Junction, Saharanpur Chowk, Rispana Bridge (bus and truck corridors)","Bus/Truck FR 18.1%, highest of all vehicle types; 156 fatal accidents"
+7,Monsoon drainage and skid-resistance treatment; Saturday-evening patrol roster,"Bridge approaches (Rispana Bridge, Lal Pul, Bindal Bridge); all hotspots on Saturdays",Jul-Aug = 19.0% of accidents; wet-road FR 9.6%; Saturday = 16.2% of accidents

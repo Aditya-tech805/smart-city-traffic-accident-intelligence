@@ -1,0 +1,26 @@
+{
+  "pearson_r_aadt_vs_accidents": 0.89,
+  "slope_per_vehicle": 0.01156,
+  "intercept": -116.4,
+  "r_squared": 0.793,
+  "top10_accident_share_pct": 58.6,
+  "top10_fatal_share_pct": 57.9,
+  "top5_accidents": 3190,
+  "peak_hours": [
+    9,
+    10,
+    11,
+    17,
+    18,
+    19,
+    20
+  ],
+  "peak_hour_traffic_share_pct": 50.1,
+  "peak_hour_accident_share_pct": 50.0,
+  "peak_hour_accidents": 4798,
+  "network_swas": 27456,
+  "total_accidents": 9600,
+  "fatal_accidents": 864,
+  "persons_killed": 1101,
+  "persons_injured": 9763
+}

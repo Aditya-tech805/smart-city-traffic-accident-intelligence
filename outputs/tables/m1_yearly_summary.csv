@@ -1,0 +1,4 @@
+year,accidents,fatal_accidents,persons_killed,persons_injured,network_aadt,accidents_yoy_pct,aadt_yoy_pct,fatality_rate_pct,accidents_per_million_vehicles
+2022,3012,268,357,3059,41009,,,8.9,8.38
+2023,3198,290,360,3275,44675,6.2,8.9,9.1,8.17
+2024,3390,306,384,3429,48370,6.0,8.3,9.0,8.0

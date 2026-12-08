@@ -1,0 +1,15 @@
+{
+  "accidents": {
+    "raw_rows": 9842,
+    "dropped_invalid_values": 52,
+    "dropped_out_of_bbox": 40,
+    "dropped_duplicates": 150,
+    "clean_rows": 9600
+  },
+  "traffic": {
+    "traffic_rows": 631296,
+    "missing_before": 15127,
+    "missing_after": 0,
+    "imputed_rows": 15127
+  }
+}

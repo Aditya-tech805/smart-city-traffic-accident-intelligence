@@ -1,0 +1,63 @@
+// Power BI semantic model - DAX measures for the Smart City Traffic & Accident Intelligence dashboard
+// Model: fact_accidents and fact_traffic_hourly (star schema from sql/schema_mysql.sql or outputs/traffic_dw.sqlite)
+// Relationships: dim_location[location_id] 1:* both facts; dim_date[date_id] 1:* both facts; dim_time[time_id] 1:* both facts;
+//                dim_weather[weather_id] 1:* fact_accidents; dim_vehicle[vehicle_id] 1:* fact_accidents
+
+// ---------------------------------------------------------------- core counts
+Total Accidents = COUNTROWS ( fact_accidents )
+Fatal Accidents = CALCULATE ( [Total Accidents], fact_accidents[severity] = "Fatal" )
+Serious Accidents = CALCULATE ( [Total Accidents], fact_accidents[severity] = "Serious" )
+Minor Accidents = CALCULATE ( [Total Accidents], fact_accidents[severity] = "Minor" )
+Persons Killed = SUM ( fact_accidents[persons_killed] )
+Persons Injured = SUM ( fact_accidents[persons_injured] )
+
+// ---------------------------------------------------------------- severity
+Fatality Rate % = DIVIDE ( [Fatal Accidents], [Total Accidents] )
+Network Fatality Rate % = CALCULATE ( [Fatality Rate %], REMOVEFILTERS ( fact_accidents, dim_location, dim_weather, dim_vehicle, dim_time ) )
+Fatality Multiplier = DIVIDE ( [Fatality Rate %], [Network Fatality Rate %] )
+SWAS = SUMX ( fact_accidents, fact_accidents[severity_score] )          // 1 x minor + 4 x serious + 12 x fatal
+
+// ---------------------------------------------------------------- exposure
+Days In Context = DISTINCTCOUNT ( fact_traffic_hourly[date_id] )
+Years In Context = DISTINCTCOUNT ( dim_date[year] )
+Total Volume = SUM ( fact_traffic_hourly[volume] )
+AADT = DIVIDE ( [Total Volume], [Days In Context] )
+Accidents per Million Vehicles =
+    DIVIDE ( [Total Accidents] * 1000000, [AADT] * 365 * [Years In Context] )
+Accidents YoY % =
+    VAR Prev = CALCULATE ( [Total Accidents], DATEADD ( dim_date[full_date], -1, YEAR ) )
+    RETURN DIVIDE ( [Total Accidents] - Prev, Prev )
+
+// ---------------------------------------------------------------- composite hotspot index (min-max over the visible junction set)
+CHI =
+    VAR T = ADDCOLUMNS ( ALLSELECTED ( dim_location[junction_name] ), "@a", [Total Accidents], "@f", [Fatal Accidents], "@v", [AADT] )
+    VAR aMin = MINX ( T, [@a] )  VAR aMax = MAXX ( T, [@a] )
+    VAR fMin = MINX ( T, [@f] )  VAR fMax = MAXX ( T, [@f] )
+    VAR vMin = MINX ( T, [@v] )  VAR vMax = MAXX ( T, [@v] )
+    RETURN
+        0.5 * DIVIDE ( [Total Accidents] - aMin, aMax - aMin )
+      + 0.3 * DIVIDE ( [Fatal Accidents] - fMin, fMax - fMin )
+      + 0.2 * DIVIDE ( [AADT] - vMin, vMax - vMin )
+CHI Rank = RANKX ( ALLSELECTED ( dim_location[junction_name] ), [CHI], , DESC, DENSE )
+Is Hotspot = IF ( [CHI Rank] <= 10, 1, 0 )
+
+// ---------------------------------------------------------------- congestion
+Mean Congestion Index = AVERAGE ( fact_traffic_hourly[congestion_index] )
+Level of Service =
+    SWITCH ( TRUE (),
+        [Mean Congestion Index] <= 0.35, "A", [Mean Congestion Index] <= 0.55, "B", [Mean Congestion Index] <= 0.75, "C",
+        [Mean Congestion Index] <= 0.90, "D", [Mean Congestion Index] <= 1.00, "E", "F" )
+Hours CI >= 0.85 =
+    COUNTROWS ( FILTER ( SUMMARIZE ( fact_traffic_hourly, dim_time[time_id], "@ci", [Mean Congestion Index] ), [@ci] >= 0.85 ) )
+Peak Hour Accident Share % =
+    DIVIDE ( CALCULATE ( [Total Accidents], dim_time[is_peak_hour] = TRUE () ), [Total Accidents] )
+Peak Hour Traffic Share % =
+    DIVIDE ( CALCULATE ( [Total Volume], dim_time[is_peak_hour] = TRUE () ), [Total Volume] )
+
+// ---------------------------------------------------------------- correlation (per visible junction set)
+Pearson r AADT vs Accidents =
+    VAR T = ADDCOLUMNS ( ALLSELECTED ( dim_location[location_id] ), "@x", [AADT], "@y", [Total Accidents] )
+    VAR mx = AVERAGEX ( T, [@x] )  VAR my = AVERAGEX ( T, [@y] )
+    VAR sxy = SUMX ( T, ( [@x] - mx ) * ( [@y] - my ) )
+    VAR sxx = SUMX ( T, ( [@x] - mx ) ^ 2 )  VAR syy = SUMX ( T, ( [@y] - my ) ^ 2 )
+    RETURN DIVIDE ( sxy, SQRT ( sxx * syy ) )

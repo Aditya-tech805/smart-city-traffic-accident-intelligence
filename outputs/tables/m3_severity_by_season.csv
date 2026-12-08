@@ -1,0 +1,5 @@
+season,accidents,minor,serious,fatal,persons_killed,persons_injured,share_pct,fatal_share_pct,fatality_rate_pct,fatality_rate_multiplier,swas
+Monsoon,2581,1588,766,227,286,2654,26.9,26.3,8.8,0.98,7376
+Post-monsoon,1566,972,456,138,170,1605,16.3,16.0,8.8,0.98,4452
+Summer,3024,1900,888,236,302,3049,31.5,27.3,7.8,0.87,8284
+Winter,2429,1492,674,263,343,2455,25.3,30.4,10.8,1.2,7344

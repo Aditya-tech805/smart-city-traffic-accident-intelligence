@@ -1,0 +1,6 @@
+zone,accidents,minor,serious,fatal,persons_killed,persons_injured,share_pct,fatal_share_pct,fatality_rate_pct,fatality_rate_multiplier,swas
+Central,2498,1622,700,176,240,2484,26.0,20.4,7.0,0.78,6534
+East,1244,751,370,123,166,1356,13.0,14.2,9.9,1.1,3707
+North,1327,852,354,121,148,1271,13.8,14.0,9.1,1.01,3720
+South,2511,1484,770,257,327,2602,26.2,29.7,10.2,1.13,7648
+West,2020,1243,590,187,220,2050,21.0,21.6,9.3,1.03,5847

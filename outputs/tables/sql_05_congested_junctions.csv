@@ -1,0 +1,11 @@
+junction_name,zone,hours_ci_ge_085,peak_ci,congested_hours
+ISBT Junction,South,6,1.18,"9,10,17,18,19,20"
+Saharanpur Chowk,West,4,1.1,"17,18,19,20"
+Rispana Bridge,South,4,1.095,"17,18,19,20"
+Survey Chowk,Central,4,1.071,"17,18,19,20"
+Ballupur Chowk,West,3,1.03,"17,18,19"
+Jogiwala Chowk,East,3,1.026,"17,18,19"
+Clock Tower (Ghantaghar),Central,3,1.02,"17,18,19"
+Araghar Chowk,Central,3,1.018,"17,18,19"
+Dilaram Chowk,North,3,1.001,"17,18,19"
+Sahastradhara Crossing,East,3,1.0,"17,18,19"

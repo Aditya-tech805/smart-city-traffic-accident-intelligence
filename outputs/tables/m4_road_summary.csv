@@ -1,0 +1,4 @@
+road_condition,accidents,minor,serious,fatal,persons_killed,persons_injured,share_pct,fatal_share_pct,fatality_rate_pct,fatality_rate_multiplier,swas
+Dry,5894,3688,1740,466,598,5922,61.4,53.9,7.9,0.88,16240
+Wet,2621,1617,752,252,308,2722,27.3,29.2,9.6,1.07,7649
+Damaged / Under repair,1085,647,292,146,195,1119,11.3,16.9,13.5,1.5,3567

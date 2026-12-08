@@ -1,0 +1,11 @@
+junction_name,zone,accidents,fatal_accidents,fatality_rate_pct,aadt,accidents_per_million_vehicles
+ISBT Junction,South,712,74,10.4,68419.0,9.5
+Saharanpur Chowk,West,668,61,9.1,63966.0,9.54
+Prince Chowk,Central,641,52,8.1,55421.0,10.56
+Jogiwala Chowk,East,598,58,9.7,49612.0,11.01
+Rispana Bridge,South,571,55,9.6,63526.0,8.21
+Clock Tower (Ghantaghar),Central,547,31,5.7,58912.0,8.48
+Ballupur Chowk,West,512,43,8.4,59783.0,7.82
+Mohkampur Flyover,South,489,57,11.7,44214.0,10.1
+Survey Chowk,Central,455,29,6.4,51783.0,8.02
+Kargi Chowk,South,431,40,9.3,40894.0,9.62

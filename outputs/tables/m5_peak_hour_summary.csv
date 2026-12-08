@@ -1,0 +1,25 @@
+junction_id,junction_name,peak_hour,peak_volume,peak_ci,hours_ci_ge_085,hours_los_e_or_f,peak_los,peak_hour_accident_share_pct
+1,ISBT Junction,18,6369.87,1.18,6,4,F,48.5
+2,Saharanpur Chowk,18,5937.83,1.1,5,4,F,49.1
+5,Rispana Bridge,18,5912.13,1.09,4,3,F,49.9
+9,Survey Chowk,18,4819.33,1.07,4,3,F,47.5
+7,Ballupur Chowk,18,5560.95,1.03,4,2,F,51.4
+4,Jogiwala Chowk,18,4615.6,1.03,4,2,F,47.8
+17,Araghar Chowk,18,3664.63,1.02,4,2,F,50.0
+6,Clock Tower (Ghantaghar),18,5507.51,1.02,3,2,F,55.2
+14,Sahastradhara Crossing,18,3598.39,1.0,3,2,E,51.3
+11,Dilaram Chowk,18,4502.63,1.0,3,2,E,45.8
+12,Lal Pul,18,4400.9,0.98,3,2,E,47.6
+3,Prince Chowk,18,5137.57,0.95,2,1,E,53.7
+21,Balliwala Chowk,18,3401.24,0.94,2,1,E,50.4
+8,Mohkampur Flyover,18,4143.69,0.92,2,1,E,49.3
+15,Ladpur (Raipur Road),18,3259.18,0.91,2,1,E,47.4
+22,Niranjanpur Mandi,18,3290.95,0.91,2,1,E,50.6
+24,Jakhan (Rajpur Road),18,3205.51,0.89,1,0,D,49.8
+23,Majra (Shimla Bypass),18,3175.97,0.88,1,0,D,52.2
+13,Premnagar Chowk,18,3975.59,0.88,1,0,D,51.3
+18,Bindal Bridge,18,3144.9,0.87,1,0,D,49.2
+19,Kishan Nagar Chowk,18,3056.54,0.85,1,0,D,49.3
+10,Kargi Chowk,18,3817.55,0.85,1,0,D,52.9
+16,Nehru Colony,18,2912.78,0.81,0,0,D,51.6
+20,Mussoorie Diversion,18,2309.85,0.64,0,0,C,45.0

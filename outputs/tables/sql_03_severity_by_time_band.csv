@@ -1,0 +1,7 @@
+time_band,accidents,share_pct,fatality_rate_pct,swas
+Night (22-05),1182,12.3,15.3,4145
+Late evening (21),402,4.2,11.7,1291
+Morning (06-08),1007,10.5,8.8,2832
+Afternoon (12-16),2211,23.0,7.9,6105
+Evening peak (17-20),3025,31.5,7.8,8242
+Morning peak (09-11),1773,18.5,7.7,4841

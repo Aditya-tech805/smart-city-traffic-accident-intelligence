@@ -1,0 +1,25 @@
+junction_id,junction_name,zone,road_type,capacity_vph,latitude,longitude,sensor_id,target_accidents,target_fatal,target_aadt
+1,ISBT Junction,South,Arterial,5400,30.26,77.996,S-01,712,74,68400
+2,Saharanpur Chowk,West,Arterial,5400,30.308,77.986,S-02,668,61,63900
+3,Prince Chowk,Central,Arterial,5400,30.304,78.014,S-03,641,52,55400
+4,Jogiwala Chowk,East,Sub-arterial,4500,30.28,78.08,S-04,598,58,49600
+5,Rispana Bridge,South,Arterial,5400,30.284,78.044,S-05,571,55,63500
+6,Clock Tower (Ghantaghar),Central,Arterial,5400,30.32,78.02,S-06,547,31,58900
+7,Ballupur Chowk,West,Arterial,5400,30.336,77.976,S-07,512,43,59800
+8,Mohkampur Flyover,South,Sub-arterial,4500,30.26,78.072,S-08,489,57,44200
+9,Survey Chowk,Central,Sub-arterial,4500,30.326,78.032,S-09,455,29,51800
+10,Kargi Chowk,South,Sub-arterial,4500,30.264,78.02,S-10,431,40,40900
+11,Dilaram Chowk,North,Sub-arterial,4500,30.348,78.03,S-11,358,28,48300
+12,Lal Pul,West,Sub-arterial,4500,30.29,77.98,S-12,336,30,47500
+13,Premnagar Chowk,West,Sub-arterial,4500,30.332,77.944,S-13,228,24,42600
+14,Sahastradhara Crossing,East,Collector,3600,30.34,78.084,S-14,302,27,38900
+15,Ladpur (Raipur Road),East,Collector,3600,30.316,78.068,S-15,344,38,35100
+16,Nehru Colony,Central,Collector,3600,30.3,78.036,S-16,281,20,31600
+17,Araghar Chowk,Central,Collector,3600,30.308,78.028,S-17,302,23,39500
+18,Bindal Bridge,North,Collector,3600,30.332,78.004,S-18,244,18,33800
+19,Kishan Nagar Chowk,North,Collector,3600,30.328,77.992,S-19,227,19,32900
+20,Mussoorie Diversion,North,Collector,3600,30.388,78.024,S-20,251,36,24800
+21,Balliwala Chowk,Central,Collector,3600,30.316,77.99,S-21,272,21,36700
+22,Niranjanpur Mandi,South,Collector,3600,30.276,77.98,S-22,308,31,35600
+23,Majra (Shimla Bypass),West,Collector,3600,30.264,77.964,S-23,276,29,34200
+24,Jakhan (Rajpur Road),North,Collector,3600,30.368,78.036,S-24,247,20,34500

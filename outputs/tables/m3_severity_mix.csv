@@ -1,0 +1,4 @@
+severity,accidents,share_pct,weight,weighted_score
+Minor,5952,62.0,1,5952
+Serious,2784,29.0,4,11136
+Fatal,864,9.0,12,10368

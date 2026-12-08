@@ -1,0 +1,6 @@
+vehicle_type,accidents,minor,serious,fatal,persons_killed,persons_injured,share_pct,fatal_share_pct,fatality_rate_pct,fatality_rate_multiplier,swas
+Two-wheeler,4416,2749,1243,424,535,4439,46.0,49.1,9.6,1.07,12809
+Car,2592,1651,808,133,163,2665,27.0,15.4,5.1,0.57,6479
+Auto / Taxi,1056,664,331,61,75,1118,11.0,7.1,5.8,0.64,2720
+Bus / Truck,864,508,200,156,205,855,9.0,18.1,18.1,2.01,3180
+Pedestrian / Cycle,672,380,202,90,123,686,7.0,10.4,13.4,1.49,2268

@@ -1,0 +1,9 @@
+{
+  "valid_records": 9600,
+  "duplicates": 150,
+  "out_of_bbox": 40,
+  "invalid_values": 52,
+  "raw_rows": 9842,
+  "traffic_rows": 631296,
+  "traffic_missing": 15127
+}

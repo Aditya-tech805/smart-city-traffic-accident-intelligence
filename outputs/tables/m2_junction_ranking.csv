@@ -1,0 +1,25 @@
+junction_id,chi_rank,junction_name,zone,road_type,latitude,longitude,capacity_vph,accidents,fatal_accidents,serious_accidents,minor_accidents,persons_killed,aadt,fatality_rate_pct,accidents_per_million_vehicles,swas,chi,is_hotspot
+1,1,ISBT Junction,South,Arterial,30.26,77.996,5400,712,74,218,420,93,68414,10.4,9.5,2180,1.0,True
+2,2,Saharanpur Chowk,West,Arterial,30.308,77.986,5400,668,61,195,412,70,63961,9.1,9.54,1924,0.865,True
+3,3,Prince Chowk,Central,Arterial,30.304,78.014,5400,641,52,178,411,67,55417,8.1,10.56,1747,0.749,True
+5,4,Rispana Bridge,South,Arterial,30.284,78.044,5400,571,55,176,340,70,63521,9.6,8.21,1704,0.73,True
+4,5,Jogiwala Chowk,East,Sub-arterial,30.28,78.08,4500,598,58,178,362,81,49608,9.7,11.01,1770,0.711,True
+7,6,Ballupur Chowk,West,Arterial,30.336,77.976,5400,512,43,151,318,52,59778,8.4,7.82,1438,0.588,True
+8,7,Mohkampur Flyover,South,Sub-arterial,30.26,78.072,4500,489,57,148,284,71,44211,11.7,10.1,1560,0.568,True
+6,8,Clock Tower (Ghantaghar),Central,Arterial,30.32,78.02,5400,547,31,155,361,40,58908,5.7,8.48,1353,0.556,True
+9,9,Survey Chowk,Central,Sub-arterial,30.326,78.032,4500,455,29,128,298,42,51779,6.4,8.02,1158,0.418,True
+10,10,Kargi Chowk,South,Sub-arterial,30.264,78.02,4500,431,40,133,258,50,40891,9.3,9.63,1270,0.402,True
+11,11,Dilaram Chowk,North,Sub-arterial,30.348,78.03,4500,358,28,97,233,35,48316,7.8,6.77,957,0.297,False
+12,12,Lal Pul,West,Sub-arterial,30.29,77.98,4500,336,30,98,208,34,47451,8.9,6.47,960,0.281,False
+15,13,Ladpur (Raipur Road),East,Collector,30.316,78.068,3600,344,38,101,205,48,35092,11.0,8.95,1065,0.275,False
+22,14,Niranjanpur Mandi,South,Collector,30.276,77.98,3600,308,31,95,182,43,35618,10.1,7.9,934,0.203,False
+14,15,Sahastradhara Crossing,East,Collector,30.34,78.084,3600,302,27,91,184,37,38885,8.9,7.09,872,0.19,False
+17,16,Araghar Chowk,Central,Collector,30.308,78.028,3600,302,23,84,195,32,39505,7.6,6.98,807,0.172,False
+23,17,Majra (Shimla Bypass),West,Collector,30.264,77.964,3600,276,29,80,167,34,34184,10.5,7.37,835,0.153,False
+20,18,Mussoorie Diversion,North,Collector,30.388,78.024,3600,251,36,63,152,42,24776,14.3,9.25,836,0.121,False
+21,19,Balliwala Chowk,Central,Collector,30.316,77.99,3600,272,21,76,175,32,36690,7.7,6.77,731,0.117,False
+13,20,Premnagar Chowk,West,Sub-arterial,30.332,77.944,4500,228,24,66,138,30,42625,10.5,4.88,690,0.115,False
+16,21,Nehru Colony,Central,Collector,30.3,78.036,3600,281,20,79,182,27,31604,7.1,8.12,738,0.098,False
+24,22,Jakhan (Rajpur Road),North,Collector,30.368,78.036,3600,247,20,67,160,22,34520,8.1,6.53,668,0.076,False
+18,23,Bindal Bridge,North,Collector,30.332,78.004,3600,244,18,66,160,20,33778,7.4,6.6,640,0.059,False
+19,24,Kishan Nagar Chowk,North,Collector,30.328,77.992,3600,227,19,61,147,29,32892,8.4,6.3,619,0.043,False

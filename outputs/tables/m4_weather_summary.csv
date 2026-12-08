@@ -1,0 +1,5 @@
+weather,accidents,minor,serious,fatal,persons_killed,persons_injured,share_pct,fatal_share_pct,fatality_rate_pct,fatality_rate_multiplier,swas
+Clear,5520,3484,1639,397,512,5584,57.5,45.9,7.2,0.8,14804
+Rain,2285,1381,666,238,294,2342,23.8,27.5,10.4,1.16,6901
+Fog,1162,687,303,172,225,1195,12.1,19.9,14.8,1.64,3963
+Hail / Other,633,400,176,57,70,642,6.6,6.6,9.0,1.0,1788
